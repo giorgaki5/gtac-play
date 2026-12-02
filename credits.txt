@@ -1,0 +1,9 @@
+# Data attribution
+
+**OpenStreetMap.** Building footprints, heights, addresses, parks, parking and street centerlines in `data/osm/` come from OpenStreetMap. © OpenStreetMap contributors, available under the Open Database License (ODbL 1.0): https://www.openstreetmap.org/copyright. If the game ships with OSM-derived geometry, show "© OpenStreetMap contributors" in the credits or on the title screen.
+
+**Divvy.** Station names, locations and dock counts in `data/divvy/stations.json` come from the Divvy GBFS feed (https://gbfs.divvybikes.com/gbfs/gbfs.json), operated by Lyft Bikes and Scooters, LLC for the City of Chicago. The fallback list inside the game is Divvy's 2017 station list from Chicago open data. See the Divvy Data License Agreement: https://divvybikes.com/data-license-agreement. Divvy is a trademark of the City of Chicago; the in-game name is pending the parody review.
+
+**three.js** r128, MIT License, loaded from cdnjs.
+
+**Old Town businesses.** Business names and addresses come from the Old Town Merchants & Residents Association 2026 directory and public listings; they stay real only until the parody review.
