@@ -4,6 +4,8 @@
 
 **Divvy.** Station names, locations and dock counts in `data/divvy/stations.json` come from the Divvy GBFS feed (https://gbfs.divvybikes.com/gbfs/gbfs.json), operated by Lyft Bikes and Scooters, LLC for the City of Chicago. The fallback list inside the game is Divvy's 2017 station list from Chicago open data. See the Divvy Data License Agreement: https://divvybikes.com/data-license-agreement. Divvy is a trademark of the City of Chicago; the in-game name is pending the parody review.
 
-**three.js** r128, MIT License, loaded from cdnjs.
+**three.js** r128, MIT License, served from the game's own site (`vendor/three-0.128.0/`, with its LICENSE).
+
+**Fonts.** Anton (The Anton Project Authors), Barlow and Barlow Condensed (The Barlow Project Authors), Pacifico (The Pacifico Project Authors), SIL Open Font License 1.1, served from the game's own site (`vendor/fonts/`, with OFL.txt).
 
 **Old Town businesses.** Business names and addresses come from the Old Town Merchants & Residents Association 2026 directory and public listings; they stay real only until the parody review.
