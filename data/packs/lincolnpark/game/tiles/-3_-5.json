@@ -1,0 +1,11 @@
+{"pack":"lincolnpark","tile":[-3,-5],
+"streets":[
+[18,{"name":"Altgeld St","pre":"W","kind":"local","w":8,"sw":3,"pts":[[799.6,2491.5],[821.3,2492.9]],"zone":"res"}],
+[19,{"name":"Lill Ave","pre":"W","kind":"local","w":8,"sw":3,"pts":[[800,2534.5],[819.5,2536.9]],"zone":"res"}]
+],
+"parkAreas":[
+[86,[19,0,0,0,-8874,-16985,-8541,-16925,-8541,-16871,-8500,-16864,-8500,-16667,-8874,-16734]]
+],
+"places":[
+[11,["Biograph Theatre","tourism=attraction",-981.88,-1720.49,32]]
+]}
