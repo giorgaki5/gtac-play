@@ -1,4 +1,4 @@
 {"pack":"nearnorth","tile":[-3,2],
 "streets":[
-[62,{"name":"Hooker St","pre":"N","kind":"local","w":8,"sw":3,"pts":[[801.1,991.9],[810.8,996.6],[801.1,1011.2]],"zone":"res"}]
+[55,{"name":"Hooker St","pre":"N","kind":"local","w":8,"sw":3,"pts":[[801.2,991.8],[811,996.5],[801.2,1010.9]],"zone":"res"}]
 ]}
