@@ -1,1 +1,1 @@
-{"version":1,"include":["/report","/score","/weather"],"exclude":[]}
+{"version":1,"include":["/report","/score","/weather","/inbox","/inbox/*"],"exclude":[]}
