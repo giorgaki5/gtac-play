@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Advertise with us</title>
+<style>
+:root{color-scheme:light dark;--bg:#f7f5f0;--fg:#22262b;--card:#fff;--line:#cfcabf;--muted:#5d6268;--go:#0b5d8a;--goT:#fff;--bad:#a3261b}
+@media (prefers-color-scheme:dark){:root{--bg:#16191d;--fg:#e8e6e1;--card:#20252b;--line:#454d56;--muted:#a9afb6;--go:#7cc4ea;--goT:#10151a;--bad:#ff9a8f}}
+*{box-sizing:border-box}
+body{font:17px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;max-width:40rem;margin:0 auto;padding:2.2rem 1.2rem 4rem;background:var(--bg);color:var(--fg)}
+h1{font-size:2rem;line-height:1.15;margin:0 0 .6rem}p{margin:.5rem 0}a{color:var(--go)}
+form{margin-top:1.6rem}
+label,legend{display:block;font-weight:600;margin:0 0 .3rem;padding:0}.o{font-weight:400;color:var(--muted)}
+.f{margin-bottom:1.1rem}
+input:not([type=checkbox]),textarea{width:100%;font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:.6rem .7rem}
+textarea{resize:vertical;min-height:7.5rem}
+fieldset{border:0;margin:0 0 1.1rem;padding:0}fieldset label{font-weight:400;display:flex;gap:.6rem;align-items:center;min-height:2.6rem;margin:0}fieldset input{width:1.2rem;height:1.2rem;flex:none;accent-color:var(--go)}
+button{font:inherit;font-weight:600;background:var(--go);color:var(--goT);border:0;border-radius:6px;padding:.75rem 1.4rem;min-height:2.8rem;cursor:pointer}button:disabled{opacity:.6;cursor:default}
+:focus-visible{outline:3px solid var(--go);outline-offset:2px}
+#say{min-height:1.6em;margin-top:.8rem}#say.bad{color:var(--bad)}.trap{position:absolute;left:-9999px}
+.small{font-size:.95rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<h1>Advertise with us</h1>
+<p>The game is set in a detailed Chicago that people walk and drive through for free in their browser. Your brand can be part of that city.</p>
+<p class="small">The game is for adults. It shows crime and violence and has strong satire.</p>
+<form id="f" novalidate>
+<div class="f"><label for="brand">Company or brand</label><input id="brand" maxlength="80" autocomplete="organization" required></div>
+<div class="f"><label for="email">Email we can answer to</label><input id="email" type="email" maxlength="120" autocomplete="email" required></div>
+<div class="f"><label for="web">Website <span class="o">(optional)</span></label><input id="web" type="text" inputmode="url" maxlength="200" autocomplete="url"></div>
+<fieldset><legend>Where would you like to be seen? <span class="o">(optional)</span></legend>
+<label><input type="checkbox" name="where" value="Billboards">On billboards in the city</label>
+<label><input type="checkbox" name="where" value="Bus stops and stations">At bus stops and L stations</label>
+<label><input type="checkbox" name="where" value="A shop">As a shop in the city</label>
+<label><input type="checkbox" name="where" value="Beside the game">Beside the game, on the page</label></fieldset>
+<div class="f"><label for="text">What do you have in mind?</label><textarea id="text" maxlength="1500" required></textarea></div>
+<div class="trap" aria-hidden="true"><label for="fax">Leave this empty</label><input id="fax" tabindex="-1" autocomplete="off"></div>
+<button id="go">Send request</button>
+<p id="say" role="status"></p>
+<p class="small">We use what you send only to answer you. See <a href="privacy.html">Privacy</a>.</p>
+</form>
+<script>
+'use strict';
+const $ = id => document.getElementById(id), say = (t, bad) => { $('say').textContent = t; $('say').className = bad ? 'bad' : ''; };
+$('f').onsubmit = async e => { e.preventDefault();
+  const d = { brand: $('brand').value.trim(), email: $('email').value.trim(), web: $('web').value.trim(), text: $('text').value.trim(), fax: $('fax').value, where: [...document.querySelectorAll('[name=where]:checked')].map(q => q.value) };
+  const no = (id, t) => { say(t, true); $(id).focus(); };
+  if (d.brand.length < 2) return no('brand', 'Please tell us the company or brand.'); if (!/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(d.email)) return no('email', 'Please check the email address.'); if (d.text.length < 10) return no('text', 'Please write a sentence or two about your idea.');
+  $('go').disabled = true; say('Sending…');
+  try { const r = await fetch('/offer', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d) }); if (!r.ok) throw r.status; $('f').replaceChildren(Object.assign(document.createElement('p'), { id: 'done', textContent: 'Thank you! Your request has arrived. We’ll answer by email.' })); }
+  catch (s) { $('go').disabled = false; say(s === 429 ? 'Too many requests just now. Please try again in an hour.' : 'That didn’t work. Your text is still here, please try again.', true); } };
+</script>
+</body>
+</html>
