@@ -1,6 +1,7 @@
 {"pack":"loop","tile":[-1,8],
 "streets":[
-[70,{"name":"Adams St","pre":"W","kind":"local","w":13.3,"sw":4.2,"pts":[[400,-121.5],[377.5,-121.5]],"zone":"mixed"}]
+[69,{"name":"Adams St","pre":"W","kind":"local","w":13.3,"sw":4.2,"pts":[[400,-121.5],[377.5,-121.5]],"zone":"mixed"}],
+[82,{"id":"WKU-S1","part":1,"name":"Wacker Dr","kind":"major","w":5,"sw":2.2,"zone":"mixed","oneway":1,"lanes":[1,0],"lw":4,"nopark":true,"pre":"S","pts":[[366.58,-273.72],[365.7,-286.94],[363.91,-290.2],[344.89,-324.23],[339.82,-335.96],[329.9,-344.73]],"in0":20,"out0":20,"side":1}]
 ],
 "alleys":[
 [60,[[[398.21,-155.62],[389.1,-155.71]],null,null,0,0]],

@@ -2,11 +2,11 @@
 "streets":[
 [20,{"name":"Stetson Ave","pre":"N","kind":"local","w":14,"sw":4,"pts":[[-233,156],[-233,280]],"zone":"gold"}],
 [29,{"name":"Beaubien Ct","pre":"N","kind":"local","w":11.7,"sw":1.9,"pts":[[-166,156],[-166,227]],"zone":"gold"}],
-[33,{"name":"Garland Ct","pre":"N","kind":"local","w":8.5,"sw":3.3,"pts":[[-108.7,156],[-108.5,180],[-98.6,280]],"zone":"gold"}],
-[37,{"name":"South Water St","pre":"E","kind":"local","w":8,"sw":3,"pts":[[-233,270],[-436,270]],"zone":"gold","osmStreet":true}],
-[44,{"name":"Lake St","pre":"E","kind":"local","w":16.7,"sw":4.4,"pts":[[-141.5,227],[-183.9,227]],"zone":"mixed"}],
-[47,{"name":"Randolph St","pre":"E","kind":"local","w":15.9,"sw":4.8,"pts":[[-141.5,155.94],[-125.8,157.6],[0,156]],"zone":"main","id":"LOW3","lanes":[3,0],"lw":3.4,"oneway":1}],
-[48,{"name":"Randolph St","pre":"E","kind":"local","w":15.9,"sw":4.8,"pts":[[-141.5,155.94],[-150.4,155],[-168.3,157.6],[-183.9,156],[-436,156]],"zone":"main"}]
+[32,{"name":"Garland Ct","pre":"N","kind":"local","w":8.5,"sw":3.3,"pts":[[-108.7,156],[-108.5,180],[-98.6,280]],"zone":"gold"}],
+[36,{"name":"South Water St","pre":"E","kind":"local","w":8,"sw":3,"pts":[[-233,270],[-436,270]],"zone":"gold","osmStreet":true}],
+[43,{"name":"Lake St","pre":"E","kind":"local","w":16.7,"sw":4.4,"pts":[[-141.5,227],[-183.9,227]],"zone":"mixed"}],
+[46,{"name":"Randolph St","pre":"E","kind":"local","w":15.9,"sw":4.8,"pts":[[-141.5,155.94],[-125.8,157.6],[0,156]],"zone":"main","id":"LOW3","lanes":[3,0],"lw":3.4,"oneway":1}],
+[47,{"name":"Randolph St","pre":"E","kind":"local","w":15.9,"sw":4.8,"pts":[[-141.5,155.94],[-150.4,155],[-168.3,157.6],[-183.9,156],[-436,156]],"zone":"main"}]
 ],
 "alleys":[
 [74,[[[-81.26,205.53],[-65.13,205.49],[-57.64,203.56]],null,null,0,0]]

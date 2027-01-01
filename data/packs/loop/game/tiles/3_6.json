@@ -2,10 +2,12 @@
 "streets":[
 [4,{"name":"Columbus Dr","pre":"N","kind":"local","w":25,"sw":4,"pts":[[-299.3,156],[-300.5,280]],"zone":"gold"}],
 [14,{"name":"Benton Pl","pre":"E","kind":"local","w":9,"sw":2,"pts":[[-365.5,213.9],[-436,213.9],[-484,216]],"zone":"gold"}],
-[32,{"name":"Field Blvd","pre":"N","kind":"local","w":14,"sw":4,"pts":[[-436,156],[-436,213.9]],"zone":"gold"}],
-[35,{"name":"Park Dr","pre":"N","kind":"local","w":9,"sw":3,"pts":[[-365.5,213.9],[-365.5,279]],"zone":"gold"}],
-[38,{"name":"Columbus Dr","pre":"N","kind":"major","w":25,"sw":4,"pts":[[-299.3,156],[-289.1,20.5]],"zone":"gold","osmStreet":true}],
-[81,{"name":"Randolph St","pre":"E","kind":"local","w":15.9,"sw":4.8,"pts":[[-436,156],[-504,156]],"zone":"main"}]
+[31,{"name":"Field Blvd","pre":"N","kind":"local","w":14,"sw":4,"pts":[[-436,156],[-436,213.9]],"zone":"gold"}],
+[34,{"name":"Park Dr","pre":"N","kind":"local","w":9,"sw":3,"pts":[[-365.5,213.9],[-365.5,279]],"zone":"gold"}],
+[37,{"name":"Columbus Dr","pre":"N","kind":"major","w":25,"sw":4,"pts":[[-299.3,156],[-298.47,145.03]],"zone":"gold","osmStreet":true}],
+[80,{"name":"Randolph St","pre":"E","kind":"local","w":15.9,"sw":4.8,"pts":[[-436,156],[-504,156]],"zone":"main"}],
+[85,{"name":"Lower Columbus Dr","pre":"","kind":"ramp","w":14,"sw":0,"zone":"res","lanes":[2,2],"lw":3.5,"ledge":0.6,"sig":0,"drive":1,"part":1,"id":"WKL-C1","pts":[[-300.5,280],[-299.37,163],[-299.31,159.5],[-299.19,156],[-299.01,152.51],[-298.77,149.02],[-292.47,65.26]],"hy":[[0,-5.2],[310,-5.2],[384,0]],"cov":[[0,316.41]]}],
+[86,{"id":"WKU-C1","part":1,"name":"Columbus Dr","kind":"major","w":5,"sw":2.2,"zone":"mixed","oneway":1,"lanes":[1,0],"lw":4,"nopark":true,"pre":"S","pts":[[-298.47,145.03],[-291.99,133.49],[-287.79,77.64],[-292.47,65.26]],"in0":20,"out0":20,"side":1}]
 ],
 "buildings":[
 [25,[5,100,0,1,1,0,"Aqua Parkhomes",0,0,0,0,0,0,0,14194,27240,14198,26810,14194,26540,14051,26542,14055,26846,14051,27242]],

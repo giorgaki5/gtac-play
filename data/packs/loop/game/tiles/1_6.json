@@ -1,10 +1,10 @@
 {"pack":"loop","tile":[1,6],
 "streets":[
 [13,{"name":"Benton Pl","pre":"E","kind":"local","w":9,"sw":2,"pts":[[0,192.3],[-107,192.3]],"zone":"gold"}],
-[43,{"name":"Lake St","pre":"E","kind":"local","w":16.7,"sw":4.4,"pts":[[0,227],[-141.5,227]],"zone":"mixed","id":"LOW1","lanes":[3,0],"lw":3.4,"oneway":1}],
-[49,{"name":"Randolph St","pre":"W","kind":"local","w":15.9,"sw":4.8,"pts":[[0,156],[377.5,156]],"zone":"main","id":"LOW4","lanes":[3,0],"lw":3.4,"oneway":1}],
-[58,{"name":"Clark St","pre":"N","kind":"major","w":16.4,"sw":4.3,"pts":[[125.1,280],[127.4,20.5]],"zone":"mixed","id":"LOW10","lanes":[3,0],"lw":3.4,"oneway":1}],
-[64,{"name":"Wabash Ave","pre":"N","kind":"local","w":18,"sw":5.5,"pts":[[-40.5,280],[-43,276.4],[-48.2,240],[-64.6,180],[-67.9,150],[-66.8,20.5]],"zone":"main","id":"LOW14","lanes":[2,0],"lw":3.4,"oneway":1}]
+[42,{"name":"Lake St","pre":"E","kind":"local","w":16.7,"sw":4.4,"pts":[[0,227],[-141.5,227]],"zone":"mixed","id":"LOW1","lanes":[3,0],"lw":3.4,"oneway":1}],
+[48,{"name":"Randolph St","pre":"W","kind":"local","w":15.9,"sw":4.8,"pts":[[0,156],[377.5,156]],"zone":"main","id":"LOW4","lanes":[3,0],"lw":3.4,"oneway":1}],
+[57,{"name":"Clark St","pre":"N","kind":"major","w":16.4,"sw":4.3,"pts":[[125.1,280],[127.4,20.5]],"zone":"mixed","id":"LOW10","lanes":[3,0],"lw":3.4,"oneway":1}],
+[63,{"name":"Wabash Ave","pre":"N","kind":"local","w":18,"sw":5.5,"pts":[[-40.5,280],[-43,276.4],[-48.2,240],[-64.6,180],[-67.9,150],[-66.8,20.5]],"zone":"main","id":"LOW14","lanes":[2,0],"lw":3.4,"oneway":1}]
 ],
 "alleys":[
 [5,[[[0.77,256.83],[-38.49,257.09],[-46.12,258.12]],"Haddock Pl",null,0,0]],

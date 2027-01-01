@@ -1,10 +1,10 @@
 {"pack":"loop","tile":[-1,7],
 "streets":[
-[61,{"name":"Madison St","pre":"W","kind":"major","w":15.8,"sw":4.2,"pts":[[400,21.2],[377.5,21.16]],"zone":"main"}],
-[65,{"name":"Monroe St","pre":"W","kind":"local","w":12.4,"sw":4.8,"pts":[[377.5,-50],[0,-50]],"zone":"mixed","id":"LOW15","lanes":[2,0],"lw":3.4,"oneway":1}],
-[66,{"name":"Monroe St","pre":"W","kind":"local","w":12.4,"sw":4.8,"pts":[[400,-50],[377.5,-50]],"zone":"mixed"}],
-[76,{"name":"Washington St","pre":"W","kind":"local","w":17.2,"sw":3.8,"pts":[[377.5,88],[0,88]],"zone":"mixed","id":"LOW23","lanes":[3,0],"lw":3.4,"oneway":1}],
-[77,{"name":"Washington St","pre":"W","kind":"local","w":17.2,"sw":3.8,"pts":[[400,88],[377.5,88]],"zone":"mixed"}]
+[60,{"name":"Madison St","pre":"W","kind":"major","w":15.8,"sw":4.2,"pts":[[400,21.2],[377.5,21.16]],"zone":"main"}],
+[64,{"name":"Monroe St","pre":"W","kind":"local","w":12.4,"sw":4.8,"pts":[[377.5,-50],[0,-50]],"zone":"mixed","id":"LOW15","lanes":[2,0],"lw":3.4,"oneway":1}],
+[65,{"name":"Monroe St","pre":"W","kind":"local","w":12.4,"sw":4.8,"pts":[[400,-50],[377.5,-50]],"zone":"mixed"}],
+[75,{"name":"Washington St","pre":"W","kind":"local","w":17.2,"sw":3.8,"pts":[[377.5,88],[0,88]],"zone":"mixed","id":"LOW23","lanes":[3,0],"lw":3.4,"oneway":1}],
+[76,{"name":"Washington St","pre":"W","kind":"local","w":17.2,"sw":3.8,"pts":[[400,88],[377.5,88]],"zone":"mixed"}]
 ],
 "alleys":[
 [0,[[[379.95,120.76],[311.02,121.08]],"Court Pl","asphalt",0,0]],
